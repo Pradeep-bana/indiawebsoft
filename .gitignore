@@ -1,0 +1,5 @@
+.gemini/
+.agents/
+.vscode/
+.idea/
+*.log
